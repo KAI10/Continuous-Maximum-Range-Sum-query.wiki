@@ -1,6 +1,6 @@
 Welcome to the Continuous-Maximum-Range-Sum-query wiki!
 # Prerequisite
-This project uses [libspatialindex](https://libspatialindex.github.io/) for indexing. You have to download,build and install it to compile and run this project.
+This project uses [libspatialindex](https://libspatialindex.github.io/) for indexing. You have to download,build and install it to compile and run this project. Instructions can be found [here](https://github.com/libspatialindex/libspatialindex/wiki/1.-Getting-Started)
 
 # Compile
 
